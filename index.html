@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>100 razones por las que te amo</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #ffe6f0;
+    overflow-x: hidden;
+}
+
+.hearts {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: rgba(255, 105, 180, 0.15);
+    transform: rotate(45deg);
+    animation: float 10s linear infinite;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: rgba(255, 105, 180, 0.15);
+    border-radius: 50%;
+}
+
+.heart::before { top: -10px; left: 0; }
+.heart::after { left: -10px; top: 0; }
+
+@keyframes float {
+    0% { transform: translateY(100vh) rotate(45deg); opacity: 0; }
+    30% { opacity: 1; }
+    100% { transform: translateY(-10vh) rotate(45deg); opacity: 0; }
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    background-color: rgba(255,255,255,0.9);
+    border-radius: 15px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+h1 { text-align: center; color: #cc0066; }
+h2 { text-align: center; font-weight: normal; margin-bottom: 30px; }
+
+ol { padding-left: 20px; }
+li { margin-bottom: 10px; }
+
+.btn {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 25px;
+    border: none;
+    background-color: #ff4da6;
+    color: white;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.mensaje {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s ease;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;     
+}
+
+.mensaje.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* IMAGEN */
+.imagen-romantica {
+    width: 250px;
+    max-width: 80%;
+    border-radius: 20px;
+    margin-top: 20px;
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+    transition: all 1s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.mensaje.visible .imagen-romantica {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+<h1>100 razones por las que te amo</h1>
+<h2>Para la mujer que amo con todo mi corazón: Rebe ❤️</h2>
+
+<ol>
+<li>Porque tu forma de ser es única.</li>
+<li>Porque me haces sentir en paz.</li>
+<li>Porque sabes cómo tratarme.</li>
+<li>Porque tu voz me calma.</li>
+<li>Porque tus ojos me atrapan.</li>
+<li>Porque tus pestañas son hermosas.</li>
+<li>Porque tu sonrisa ilumina todo.</li>
+<li>Porque tu risa es perfecta.</li>
+<li>Porque contigo me siento bien.</li>
+<li>Porque todo contigo se siente diferente.</li>
+
+<li>Porque eres dulce.</li>
+<li>Porque tienes un corazón increíble.</li>
+<li>Porque eres fuerte.</li>
+<li>Porque me entiendes.</li>
+<li>Porque me escuchas.</li>
+<li>Porque me haces sentir importante.</li>
+<li>Porque eres especial.</li>
+<li>Porque eres tú.</li>
+<li>Porque puedo ser yo contigo.</li>
+<li>Porque me haces mejor persona.</li>
+
+<li>Porque tu mirada me transmite todo.</li>
+<li>Porque tu cariño es real.</li>
+<li>Porque confío en ti.</li>
+<li>Porque me haces feliz.</li>
+<li>Porque tu ternura no tiene comparación.</li>
+<li>Porque me encanta hablar contigo.</li>
+<li>Porque cada momento contigo vale la pena.</li>
+<li>Porque me haces sentir seguro.</li>
+<li>Porque me haces sentir querido.</li>
+<li>Porque tu cariño se siente incluso en las cosas más simples.</li>
+
+<li>Porque tu cabello es hermoso.</li>
+<li>Porque tu forma de reír me encanta.</li>
+<li>Porque tu voz se queda en mi mente.</li>
+<li>Porque eres inteligente.</li>
+<li>Porque admiro quién eres.</li>
+<li>Porque me apoyas.</li>
+<li>Porque me motivas.</li>
+<li>Porque me haces sentir especial.</li>
+<li>Porque siempre estás en mi mente.</li>
+<li>Porque me haces sonreír sin darme cuenta.</li>
+
+<li>Porque contigo todo tiene sentido.</li>
+<li>Porque eres diferente a todas.</li>
+<li>Porque tu forma de querer es única.</li>
+<li>Porque me haces sentir completo.</li>
+<li>Porque me encanta estar contigo.</li>
+<li>Porque tu presencia me calma.</li>
+<li>Porque tu energía es hermosa.</li>
+<li>Porque eres increíble.</li>
+<li>Porque eres real.</li>
+<li>Porque me haces sentir vivo.</li>
+
+<li>Porque tu forma de mirarme lo dice todo.</li>
+<li>Porque tu cuerpo es hermoso de una forma natural y perfecta para mí.</li>
+<li>Porque cada parte de ti me encanta.</li>
+<li>Porque me atraes en todos los sentidos.</li>
+<li>Porque eres hermosa sin esfuerzo.</li>
+<li>Porque tu forma de ser me enamora más cada día.</li>
+<li>Porque contigo me siento en casa.</li>
+<li>Porque me haces olvidar todo lo demás.</li>
+<li>Porque eres lo que quiero.</li>
+<li>Porque me importas de verdad.</li>
+
+<li>Porque tu forma de hablar es linda.</li>
+<li>Porque tu cariño es sincero.</li>
+<li>Porque contigo todo fluye.</li>
+<li>Porque eres paz.</li>
+<li>Porque eres alegría.</li>
+<li>Porque eres todo lo que quiero.</li>
+<li>Porque contigo no necesito más.</li>
+<li>Porque me haces sentir amado.</li>
+<li>Porque me haces sentir especial.</li>
+<li>Porque simplemente eres tú.</li>
+
+<li>Porque te pienso más de lo que debería.</li>
+<li>Porque me haces falta cuando no estás.</li>
+<li>Porque contigo soy feliz.</li>
+<li>Porque eres lo mejor que me ha pasado.</li>
+<li>Porque me encanta todo de ti.</li>
+<li>Porque tu presencia cambia mi día.</li>
+<li>Porque tu voz me tranquiliza.</li>
+<li>Porque me haces sentir cosas reales.</li>
+<li>Porque eres única en mi vida.</li>
+<li>Porque no quiero a nadie más.</li>
+
+<li>Porque eres mi persona favorita.</li>
+<li>Porque me haces sentir completo.</li>
+<li>Porque todo contigo vale la pena.</li>
+<li>Porque cada día contigo es mejor.</li>
+<li>Porque te amo.</li>
+<li>Porque sí.</li>
+<li>Porque no necesito más razones.</li>
+<li>Porque eres todo lo que necesito.</li>
+<li>Porque siempre te elegiría.</li>
+<li>Porque tu eres todo lo que quiero.</li>
+  
+  <li>Porque hablar contigo alegra mi dia.</li>
+<li>Porque me has demostrado ser muy especial.</li>
+<li>Porque te he entregado mi confianza.</li>
+<li>Porque no hay dia en que no me acueste sin pensarte.</li>
+<li>Porque no hay dia en que me despierte sin pensarte.</li>
+<li>Porque tu forma de ser me encanta.</li>
+<li>Porque eres alguien tan especial, que puedo ser yo.</li>
+<li>Porque todo el dia estas en mis pensamientos.</li>
+<li>Porque eres muy buena persona.</li>
+<li>Porque podria darte muchas mas razones para estar contigo, y aun asi me faltarian las palabras..</li>
+</ol>
+
+<button class="btn" onclick="mostrarMensaje()">Ábreme ❤️</button>
+
+<div id="mensaje" class="mensaje">
+No es solo que te ame… es que eres la persona con la que quiero compartir mis días, mis momentos y todo lo que venga en la vida.<br><br>
+No hay nadie en este mundo a quien ame más que a ti.<br><br>
+Eres todo para mí, mi tranquilidad y mi felicidad.<br><br>
+Siempre te elegiría a ti ❤️
+
+<br><br>
+
+<img src="foto.jpg" class="imagen-romantica">
+</div>
+
+</div>
+
+<script>
+const heartsContainer = document.querySelector('.hearts');
+for (let i = 0; i < 30; i++) {
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+    heart.style.width = heart.style.height = (10 + Math.random() * 20) + 'px';
+    heartsContainer.appendChild(heart);
+}
+
+function mostrarMensaje() {
+    document.getElementById('mensaje').classList.add('visible');
+}
+</script>
+
+</body>
+</html>
